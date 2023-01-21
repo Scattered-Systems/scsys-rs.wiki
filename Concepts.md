@@ -1,0 +1,1 @@
+This crate seeks to implement a host of mission-critical primitives and utilities, laying the foundation for the ecosystem while standardizing developmental procedures throughout. The main focus of the crate remains in areas from errors, common structures, and types as well as diving into Rust's object-oriented features with several traits. 
